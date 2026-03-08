@@ -1,5 +1,3 @@
-# 🚀 DevOps
-
 ## Processo de Implantação
 
 O projeto **KCALMA** utiliza um fluxo automatizado de **Integração Contínua (CI)** e **Entrega Contínua (CD)** utilizando **GitHub Actions**. O objetivo é garantir organização no desenvolvimento, padronização de entregas e maior confiabilidade no processo de integração de código.
