@@ -14,7 +14,5 @@
 
 ### Requisitos Não-Funcionais
 - Interface simples e intuitiva.
-- Tempo de resposta adequado para uso em dispositivos móveis.
 - Persistência segura dos dados do usuário.
 - Arquitetura que permita evolução incremental.
-- A inteligência artificial deve atuar apenas como apoio, sem decisões automáticas críticas.
