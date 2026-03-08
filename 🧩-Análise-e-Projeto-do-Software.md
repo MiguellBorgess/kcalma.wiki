@@ -1,5 +1,5 @@
 ### Projeto Arquitetural
-O KCALMA foi projetado seguindo uma **arquitetura em camadas**, separando responsabilidades entre frontend, backend e persistência de dados. Essa abordagem facilita a manutenção, escalabilidade e evolução do sistema.
+O KCALMA foi projetado seguindo uma **arquitetura em camadas MVC**, separando responsabilidades entre frontend, backend e persistência de dados. Essa abordagem facilita a manutenção, escalabilidade e evolução do sistema.
 
 > ⚠️ **Disclaimer:** Inserir diagrama de arquitetura do sistema.
 
