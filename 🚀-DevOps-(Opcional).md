@@ -1,4 +1,3 @@
-```markdown
 # 🚀 DevOps
 
 ## Processo de Implantação
@@ -148,4 +147,3 @@ A padronização de commits permite:
 - identificar rapidamente o tipo de alteração realizada
 - melhorar a organização das contribuições
 - auxiliar na manutenção e evolução do sistema
-```
