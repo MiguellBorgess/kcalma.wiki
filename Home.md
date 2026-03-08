@@ -8,7 +8,11 @@ A motivação para o desenvolvimento do KCALMA surgiu da necessidade de uma ferr
 
 O KCALMA foi idealizado com foco em **praticidade**, **clareza visual** e **apoio inteligente**, utilizando inteligência artificial como suporte ao usuário, sem substituir sua autonomia. O objetivo é incentivar hábitos alimentares mais conscientes por meio de dados fáceis de interpretar.
 
-### Identidade Visual
-> ⚠️ **Disclaimer:** Inserir aqui a logo oficial do sistema.
-
-> ⚠️ **Disclaimer:** Inserir prints das principais telas do sistema (Home, Registro de Refeição, Calendário, Dashboard).
+### Identidade Visual e Sistemica
+<img width="1024" height="1024" alt="Logo" src="https://github.com/user-attachments/assets/e72c560a-6889-4128-8bfd-1efed6112bb8" />
+![1](https://github.com/user-attachments/assets/03357c76-8859-4554-9c59-a971aab9e433)
+![3](https://github.com/user-attachments/assets/fe06b456-5fc9-42c9-bf0d-5581f54770fd)
+![2](https://github.com/user-attachments/assets/3e0acd9a-031e-48f7-9404-ac68c21e404d)
+![6](https://github.com/user-attachments/assets/599e1f6d-8ab0-438b-b717-25c8068f398a)
+![5](https://github.com/user-attachments/assets/0ef9f021-36f8-4ca0-8a67-2e246c8aadf9)
+![4](https://github.com/user-attachments/assets/d848a44b-9355-42ca-a50d-da53deae1c0c)
