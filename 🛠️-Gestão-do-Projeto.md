@@ -16,7 +16,7 @@ O desenvolvimento do KCALMA seguiu a metodologia **Scrum**, com o projeto dividi
 > ⚠️ **Disclaimer:** Inserir gráficos de burndown e métricas do projeto.
 
 ### Transbordo de Tarefas
-> Houve transbordo de tarefas, o que levou o entendimento dos desenvolvedores de que algumas funcionalidades iniciais não viáveis para a aplicação durante o período de desenvolvimento apresentado.
+Houve transbordo de tarefas, o que levou o entendimento dos desenvolvedores de que algumas funcionalidades iniciais não viáveis para a aplicação durante o período de desenvolvimento apresentado.
 
 ### Backlog Inicial vs Backlog Final
 O backlog inicial foi definido com foco nas funcionalidades essenciais do sistema, priorizando o núcleo do aplicativo.
