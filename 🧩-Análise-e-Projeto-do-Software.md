@@ -2,7 +2,7 @@
 
 ## Projeto Arquitetural
 
-<img width="460" height="834" alt="ArquiteturaKCalma" src="https://github.com/user-attachments/assets/6e0c4332-e565-4d09-82d9-4a32025c77e1" />
+<img width="460" height="834" alt="ArquiteturaKCalma" src="https://github.com/user-attachments/assets/8104e56f-1229-4999-8e8c-3bec71950d83" />
 
 O sistema **KCALMA** foi desenvolvido utilizando uma arquitetura baseada em **MVC**
 
@@ -29,7 +29,7 @@ Essa separação em camadas permite organizar melhor o código e manter responsa
 
 # Projeto de Componentes
 
-<img width="664" height="603" alt="Kcalma" src="https://github.com/user-attachments/assets/732e46be-bf12-447b-b909-4ec479ef2e8a" />
+<img width="698" height="723" alt="Kcalma" src="https://github.com/user-attachments/assets/1f39f236-5180-4d89-9f85-20c422e27cc6" />
 
 O sistema é dividido em componentes responsáveis por diferentes funcionalidades da aplicação. Esses componentes são organizados principalmente dentro das camadas de **controllers**, **services**, **repositories** e **domain**.
 
