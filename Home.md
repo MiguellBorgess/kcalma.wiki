@@ -1,7 +1,7 @@
 ### Visão Geral do Sistema
 O **KCALMA** é um aplicativo voltado para o acompanhamento alimentar diário por meio da contagem de calorias. O sistema permite que o usuário registre suas refeições, acompanhe seu consumo calórico ao longo do tempo e verifique se está atingindo suas metas nutricionais de forma prática e visual.
 
-O aplicativo oferece tanto o **registro manual de refeições** quanto o **registro por meio de imagens**, onde uma inteligência artificial identifica os alimentos presentes no prato, auxiliando o usuário no preenchimento dos dados. Além disso, o KCALMA disponibiliza um calendário alimentar e um dashboard de evolução, promovendo uma visão clara e organizada do progresso do usuário.
+O aplicativo oferece **registro de refeições**, com alimentos pré-cadastrados e fácil interação e definição de quantidades, auxiliando o usuário no preenchimento dos dados. Além disso, o KCALMA disponibiliza um calendário alimentar e um informações de evolução, promovendo uma visão clara e organizada do progresso do usuário.
 
 ### Motivação do Projeto
 A motivação para o desenvolvimento do KCALMA surgiu da necessidade de uma ferramenta simples e acessível para o controle alimentar diário. Muitos aplicativos existentes apresentam interfaces complexas ou exigem alto esforço de registro, o que dificulta a consistência do uso.
