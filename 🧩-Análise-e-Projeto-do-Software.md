@@ -29,6 +29,8 @@ Essa separação em camadas permite organizar melhor o código e manter responsa
 
 # Projeto de Componentes
 
+<img width="664" height="603" alt="Kcalma" src="https://github.com/user-attachments/assets/732e46be-bf12-447b-b909-4ec479ef2e8a" />
+
 O sistema é dividido em componentes responsáveis por diferentes funcionalidades da aplicação. Esses componentes são organizados principalmente dentro das camadas de **controllers**, **services**, **repositories** e **domain**.
 
 ## Componente de Autenticação
