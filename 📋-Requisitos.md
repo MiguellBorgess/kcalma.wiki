@@ -18,7 +18,7 @@ O desenvolvimento foi organizado utilizando **Scrum**, dividido em sprints com h
 | H6 | Visualização do total calórico | Sprint 3 | 8 | ✅ Entregue |
 | H7 | Calendário alimentar | Sprint 3 | 12 | ✅ Entregue |
 | H8 | Definição de metas calóricas | Sprint 3 | 11 | ❌ Não entregue |
-| H9 | Dashboard de evolução | Sprint 4 | 17 | ✅ Entregue |
+| H9 | Dashboard de evolução | Sprint 4 | 17 | ⚡ Parcial |
 
 ---
 
