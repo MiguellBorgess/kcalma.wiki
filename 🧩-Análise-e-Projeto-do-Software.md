@@ -2,7 +2,7 @@
 
 ## Projeto Arquitetural
 
-<img width="460" height="834" alt="ArquiteturaKCalma" src="https://github.com/user-attachments/assets/8104e56f-1229-4999-8e8c-3bec71950d83" />
+<img width="382" height="964" alt="ArquiteturaKCalma" src="https://github.com/user-attachments/assets/a0e4989a-4811-4ad8-83ab-181b49669e4b" />
 
 O sistema **KCALMA** foi desenvolvido utilizando uma arquitetura baseada em **MVC**
 
