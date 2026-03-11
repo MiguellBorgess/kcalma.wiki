@@ -7,7 +7,6 @@ O KCALMA foi projetado seguindo uma **arquitetura em camadas MVC**, separando re
 Os principais componentes do sistema são:
 ...... preencher
 
-
-<img width="4096" height="525" alt="ZLR9RJ~1" src="https://github.com/user-attachments/assets/220f50b0-5900-45df-bb2b-2864939fd831" />
+[Link para Imagem](https://1drv.ms/i/c/1b27f230f11ec957/IQD8efxm8yX0SpyQW9JuP50AAe58a_q5MYvACZjR2mD99mo?e=CMCVf0)
 <img width="2730" height="525" alt="ZLLDRN~1" src="https://github.com/user-attachments/assets/f4337950-3b8d-45cc-898b-84b79f6d8f0d" />
 
