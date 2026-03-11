@@ -5,11 +5,7 @@ O KCALMA foi projetado seguindo uma **arquitetura em camadas MVC**, separando re
 
 ### Projeto de Componentes
 Os principais componentes do sistema são:
-- Módulo de Autenticação
-- Módulo de Usuário e Perfil
-- Módulo de Refeições e Alimentos
-- Módulo de Metas Calóricas
-- Módulo de Inteligência Artificial
-- Módulo de Visualização (Dashboard e Calendário)
+...... preencher
 
-> ⚠️ **Disclaimer:** Inserir diagramas UML (componentes, classes, implantação ou pacotes).
+
+<img width="4096" height="525" alt="ZLR9RJ~1" src="https://github.com/user-attachments/assets/220f50b0-5900-45df-bb2b-2864939fd831" />
