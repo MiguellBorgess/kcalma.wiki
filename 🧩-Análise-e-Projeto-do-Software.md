@@ -1,4 +1,3 @@
-````markdown
 # Análise e Projeto do Software
 
 ## Projeto Arquitetural
