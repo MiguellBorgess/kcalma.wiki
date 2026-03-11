@@ -2,6 +2,8 @@
 
 ## Projeto Arquitetural
 
+<img width="460" height="834" alt="ArquiteturaKCalma" src="https://github.com/user-attachments/assets/6e0c4332-e565-4d09-82d9-4a32025c77e1" />
+
 O sistema **KCALMA** foi desenvolvido utilizando uma arquitetura baseada em **MVC**
 
 O **frontend** é responsável pela interface com o usuário e pela interação com o sistema através do navegador. Essa camada realiza requisições HTTP para o backend utilizando o padrão **REST**, enviando e recebendo dados por meio da API.
@@ -228,6 +230,3 @@ if (input.altura() < 50 || input.altura() > 300)
 ```
 
 Essa validação garante que os dados armazenados no sistema estejam dentro de limites definidos pela aplicação.
-
-```
-```
