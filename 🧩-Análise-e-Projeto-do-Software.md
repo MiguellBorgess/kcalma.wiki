@@ -1,7 +1,8 @@
 ### Projeto Arquitetural
 O KCALMA foi projetado seguindo uma **arquitetura em camadas MVC**, separando responsabilidades entre frontend, backend e persistência de dados. Essa abordagem facilita a manutenção, escalabilidade e evolução do sistema.
 
-> ⚠️ **Disclaimer:** Inserir diagrama de arquitetura do sistema.
+<img width="460" height="834" alt="ArquiteturaKCalma" src="https://github.com/user-attachments/assets/eb7b3715-4e54-4a55-94ae-5f0add0f99d2" />
+
 
 ### Projeto de Componentes
 Os principais componentes do sistema são:
