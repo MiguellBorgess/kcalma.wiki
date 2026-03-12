@@ -12,4 +12,4 @@ No início do projeto, uma das principais dificuldades foi a adaptação ao mode
 
 Outro desafio foi o alinhamento das ideias sobre o produto, já que nas primeiras etapas ainda era necessário definir com mais clareza quais seriam as funcionalidades e o direcionamento do sistema.
 
-Além disso, houve um contato inicial com tecnologias que ainda não eram totalmente familiares para todos os integrantes da equipe, como Spring Boot no backend, TypeScript com Vue.js no frontend e o Docker para ambiente de desenvolvimento, o que exigiu um período de adaptação no começo do desenvolvimento. Com o avanço do projeto, porém, essas dificuldades foram sendo superadas e a equipe conseguiu trabalhar com mais segurança nessas tecnologias..
+Além disso, houve um contato inicial com tecnologias que ainda não eram totalmente familiares para todos os integrantes da equipe, como Spring Boot no backend, TypeScript com React no frontend e o Docker para ambiente de desenvolvimento, o que exigiu um período de adaptação no começo do desenvolvimento. Com o avanço do projeto, porém, essas dificuldades foram sendo superadas e a equipe conseguiu trabalhar com mais segurança nessas tecnologias..
