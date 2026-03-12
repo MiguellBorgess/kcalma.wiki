@@ -1,4 +1,4 @@
-## Lições aprendidas (Engenharia de Software)
+## 📚 Lições aprendidas (Engenharia de Software)
 
 Durante o desenvolvimento do projeto foi possível aprender, na prática, diversos aspectos importantes da engenharia de software. Um dos principais aprendizados foi a importância da organização e documentação do projeto, já que a utilização da wiki ajudou a manter as informações sobre o sistema centralizadas e acessíveis para toda a equipe.
 
@@ -6,7 +6,7 @@ Também foi possível compreender melhor como funciona a divisão entre frontend
 
 De forma geral, o trabalho contribuiu para entender melhor como funciona o desenvolvimento de um sistema completo, desde a definição da ideia até a implementação das funcionalidades.
 
-## Dificuldades enfrentadas
+## ⚠️ Dificuldades enfrentadas
 
 No início do projeto, uma das principais dificuldades foi a adaptação ao modelo de desenvolvimento com CI/CD, que exigiu um tempo de aprendizado para entender melhor como funcionava o fluxo de integração e organização do código no repositório.
 
