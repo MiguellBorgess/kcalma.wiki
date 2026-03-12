@@ -1,5 +1,0 @@
-Durante o desenvolvimento do projeto foi possível aprender, na prática, diversos aspectos importantes da engenharia de software. Um dos principais aprendizados foi a importância da organização e documentação do projeto, já que a utilização da wiki ajudou a manter as informações sobre o sistema centralizadas e acessíveis para toda a equipe.
-
-Também foi possível compreender melhor como funciona a divisão entre frontend e backend, além da importância de estruturar bem cada parte do sistema para facilitar o desenvolvimento e a manutenção do código. Outro ponto importante foi a experiência com controle de versão e trabalho em equipe, que exigiu cuidado na organização das alterações e no acompanhamento do progresso do projeto.
-
-De forma geral, o trabalho contribuiu para entender melhor como funciona o desenvolvimento de um sistema completo, desde a definição da ideia até a implementação das funcionalidades.
